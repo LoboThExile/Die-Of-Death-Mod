@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "die-of-death",
+	"version": "${version}",
+	"name": "Die Of Death",
+	"description": "Unofficial mod about Die Of Death",
+	"authors": [
+		"LoboThExile and the Die Of Death Team"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "GPL-3.0",
+	"icon": "assets/die-of-death/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.lobothexile.dieofdeath.DieOfDeath"
+		],
+		"fabric-datagen": [
+			"com.lobothexile.dieofdeath.DieOfDeathDataGenerator"
+		],
+        "client": [
+            "com.lobothexile.dieofdeath.DieOfDeathClient"
+        ]
+	},
+	"mixins": [
+		"die-of-death.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
